@@ -1,0 +1,53 @@
+{
+  "name": "openchamber-kanban",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "openchamber": {
+    "apiVersion": 1,
+    "engines": {
+      "openchamber": ">=2.10.2"
+    },
+    "id": "openchamber-kanban",
+    "name": "Kanban",
+    "icon": "icon.svg",
+    "contributes": {
+      "page": {
+        "entry": "index.html",
+        "title": "Kanban"
+      },
+      "capabilities": [
+        "sessions"
+      ],
+      "service": {
+        "entry": "service.js",
+        "runtime": "host"
+      }
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate.mjs",
+    "smoke": "npm run build && node test/browser.mjs",
+    "proof": "node --test test/released-host.proof.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "@openchamber/sdk": "2.10.2",
+    "@opencode/client": "^2.5.1",
+    "@types/mdast": "^4.0.4",
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "fflate": "^0.8.4",
+    "jsonc-parser": "^3.3.1",
+    "mdast-util-from-markdown": "^2.1.0",
+    "playwright": "^1.66.1",
+    "preact": "^11.3.0",
+    "prettier": "^3.10.3",
+    "simple-git": "^4.0.2",
+    "typescript": "^7.1.2",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  }
+}

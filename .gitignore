@@ -1,0 +1,24 @@
+node_modules/
+.proof/
+dist/
+.DS_Store
+*.tsbuildinfo
+*.log
+
+# Local boards, service access lists and recovery data
+/openchamber-kanban.md
+/*_done.md
+roots.json
+linked-documents.json
+.kanban-*.tmp
+*.bundle
+
+# Machine-specific development files and generated browser captures
+.env
+.env.*
+!.env.example
+.npmrc
+*.key
+*.pem
+*.p12
+/docs/evidence/
